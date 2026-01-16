@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Foam Capital — For Advisors</title>
+  <meta name="description" content="Foam Capital partners with advisors and boutiques as a non-dilutive specialist for large financings and refinancings."/>
+  <link rel="stylesheet" href="assets/styles.css"/>
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">
+        <span class="dot"></span>
+        <span>Foam Capital</span>
+      </div>
+
+      <button id="navToggle" class="navbtn" aria-expanded="false" aria-label="Open menu">Menu</button>
+
+      <div class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="advisory.html">For Advisors</a>
+        <a href="index.html#audit">Debt Intelligence Audit</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+
+    <div id="mobileNav" class="mobileNav">
+      <a href="index.html">Home</a>
+      <a href="advisory.html">For Advisors</a>
+      <a href="index.html#audit">Debt Intelligence Audit</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <section class="hero">
+      <div class="kicker">Partner-led distribution</div>
+      <h1>Your non-dilutive specialist. You keep the client relationship.</h1>
+      <p class="sub">
+        We partner with M&amp;A boutiques, equity advisors, and family office advisors to deliver the non-dilutive leg:
+        refinancing &amp; repricing, acquisition debt, and large credit processes across Europe.
+      </p>
+
+      <div class="ctaRow">
+        <a class="btn btnPrimary" href="#contact">Discuss a partnership</a>
+        <a class="btn" href="index.html">Back to Home</a>
+      </div>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Who this is for</h3>
+        <ul>
+          <li>M&amp;A boutiques (buy-side mandates needing financing)</li>
+          <li>Equity advisors (who want a specialist partner for debt)</li>
+          <li>Family office advisors (sponsor-led transactions)</li>
+          <li>Other boutiques seeking lender access + execution depth</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>What we do for you</h3>
+        <ul>
+          <li>Structure + lender mapping</li>
+          <li>Outreach, feedback loop, term sheet negotiation</li>
+          <li>Documentation support and closing management</li>
+          <li>Optional: Debt Intelligence Audit to create a wedge</li>
+        </ul>
+      </div>
+
+      <div class="card full">
+        <h3>How we protect the relationship</h3>
+        <ul>
+          <li>We operate as a specialist: you remain front relationship owner.</li>
+          <li>No client-poaching approach; we align roles and comms upfront.</li>
+          <li>Confidentiality-by-default; anonymized materials when needed.</li>
+        </ul>
+      </div>
+
+      <div class="card full">
+        <h3>Economics</h3>
+        <p>
+          Economics are agreed deal-by-deal depending on referral vs co-execution.
+          Typical frameworks: revenue share for co-execution and referral fees for pure introductions.
+        </p>
+        <p class="small" style="margin-top:10px;">
+          Keep specifics private; share the exact split once aligned on scope.
+        </p>
+      </div>
+
+      <div class="card full" id="contact">
+        <h3>Partner contact</h3>
+        <p>
+          Email: <a class="underline" href="mailto:contact@foamcapital.com">contact@foamcapital.com</a>
+          &nbsp;•&nbsp; Phone: <a class="underline" href="tel:+33625002805">+33 6 25 00 28 05</a>
+        </p>
+
+        <div style="height:12px;"></div>
+
+        <!-- Tally embed (replace with your Tally URL) -->
+        <div class="formEmbed">
+          <iframe
+            data-tally-src="https://tally.so/r/REPLACE_ME"
+            loading="lazy"
+            width="100%"
+            height="520"
+            frameborder="0"
+            marginheight="0"
+            marginwidth="0"
+            title="Foam Capital — Partnership">
+          </iframe>
+        </div>
+
+        <p class="small" style="margin-top:10px;">
+          Suggested advisor fields: boutique type, geographies, typical client profile, deal types, and current needs.
+        </p>
+      </div>
+    </div>
+
+    <div class="sep"></div>
+
+    <div class="footer">
+      <div>Foam Capital — partner-led origination</div>
+      <div>© <span id="year"></span></div>
+    </div>
+  </div>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script src="assets/site.js"></script>
+
+  <!-- Tally embed helper -->
+  <script>
+    (function () {
+      var d = document, w = "https://tally.so/widgets/embed.js";
+      if (d.querySelector('script[src="' + w + '"]')) return;
+      var s = d.createElement("script"); s.src = w; s.async = true; d.body.appendChild(s);
+    })();
+  </script>
+</body>
+</html>

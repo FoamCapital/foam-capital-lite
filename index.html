@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Foam Capital</title>
+  <meta name="description" content="Pan-European advisor for large non-dilutive financings: refinancing, acquisition debt, growth credit and select structured solutions."/>
+  <link rel="stylesheet" href="assets/styles.css"/>
+
+  <!-- Frappe Gantt core -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/frappe-gantt@0.6.1/dist/frappe-gantt.css">
+  <link rel="stylesheet" href="assets/gantt.css">
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">
+        <span class="dot"></span>
+        <span>Foam Capital</span>
+      </div>
+
+      <button id="navToggle" class="navbtn" aria-expanded="false" aria-label="Open menu">Menu</button>
+
+      <div class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="advisory.html">For Advisors</a>
+        <a href="#audit">Debt Intelligence Audit</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+
+    <div id="mobileNav" class="mobileNav">
+      <a href="index.html">Home</a>
+      <a href="advisory.html">For Advisors</a>
+      <a href="#audit">Debt Intelligence Audit</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <section class="hero">
+      <div class="kicker">Pan-European • Non-dilutive financing</div>
+      <h1>Large financings and refinancings for sponsor-backed businesses.</h1>
+      <p class="sub">
+        We advise PE-/VC-backed and sponsor-supported companies on non-dilutive solutions:
+        refinancing &amp; repricing, acquisition debt, growth credit, and select structured transactions.
+        Europe-first, pan-European reach.
+      </p>
+
+      <div class="ctaRow">
+        <a class="btn btnPrimary" href="#contact">Request a conversation</a>
+        <a class="btn" href="advisory.html">Partner with us (advisors)</a>
+      </div>
+
+      <div class="badges" style="margin-top:14px;">
+        <span class="badge">Typical ticket: €50m–€300m+</span>
+        <span class="badge">Refi / repricing / covenant reset</span>
+        <span class="badge">Acquisition / M&amp;A financing</span>
+        <span class="badge">Success-fee led</span>
+      </div>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h3>When we’re useful</h3>
+        <ul>
+          <li>Term approaching / repricing opportunity</li>
+          <li>Need leverage for acquisition or build-up</li>
+          <li>Covenant pressure / liquidity protection</li>
+          <li>Want to expand lender universe beyond the obvious</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>How we work</h3>
+        <ul>
+          <li>Structure + materials (fast, pragmatic)</li>
+          <li>Lender mapping + outreach</li>
+          <li>Negotiation + documentation support</li>
+          <li>Closing + post-close mechanics</li>
+        </ul>
+      </div>
+
+      <div class="card full" id="audit">
+        <h3>Debt Intelligence Audit (service-led)</h3>
+        <p>
+          A focused review of an existing facility or term sheet to quantify improvement potential.
+          Deliverable includes a comparative savings model (fees, pricing, cashflows, IRR) and a concrete execution plan.
+        </p>
+        <div class="badges">
+          <span class="badge">Repricing &amp; savings estimate</span>
+          <span class="badge">Covenants &amp; structure</span>
+          <span class="badge">Execution plan</span>
+        </div>
+      </div>
+
+      <div class="card full">
+        <h3>Typical 12-week process timeline</h3>
+        <p class="small" style="margin-bottom:12px;">
+          This updates relative to the date you load the page.
+        </p>
+        <div id="gantt-target"></div>
+      </div>
+
+      <div class="card full" id="contact">
+        <h3>Contact</h3>
+        <p>
+          Email: <a class="underline" href="mailto:contact@foamcapital.com">contact@foamcapital.com</a>
+          &nbsp;•&nbsp; Phone: <a class="underline" href="tel:+33625002805">+33 6 25 00 28 05</a>
+        </p>
+
+        <div style="height:12px;"></div>
+
+        <!-- Tally embed (replace with your Tally URL) -->
+        <div class="formEmbed">
+          <iframe
+            data-tally-src="https://tally.so/r/REPLACE_ME"
+            loading="lazy"
+            width="100%"
+            height="520"
+            frameborder="0"
+            marginheight="0"
+            marginwidth="0"
+            title="Foam Capital — Contact">
+          </iframe>
+        </div>
+
+        <p class="small" style="margin-top:10px;">
+          Replace <span style="color: rgba(255,255,255,0.9)">REPLACE_ME</span> with your Tally form ID. Recommended fields: role (advisor/company), deal type, size,
+          geography, sponsor, timing, and current lender (optional).
+        </p>
+      </div>
+    </div>
+
+    <div class="sep"></div>
+
+    <div class="footer">
+      <div>Foam Capital — non-dilutive financing advisory</div>
+      <div>© <span id="year"></span></div>
+    </div>
+  </div>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script src="assets/site.js"></script>
+
+  <!-- Frappe Gantt core + timeline -->
+  <script src="https://cdn.jsdelivr.net/npm/frappe-gantt@0.6.1/dist/frappe-gantt.min.js"></script>
+  <script src="assets/gantt.js"></script>
+
+  <!-- Tally embed helper -->
+  <script>
+    (function () {
+      var d = document, w = "https://tally.so/widgets/embed.js";
+      if (d.querySelector('script[src="' + w + '"]')) return;
+      var s = d.createElement("script"); s.src = w; s.async = true; d.body.appendChild(s);
+    })();
+  </script>
+</body>
+</html>

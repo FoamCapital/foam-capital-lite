@@ -1,0 +1,14 @@
+:root { --gantt-primary: #35898b; }
+
+.gantt .bar-progress { fill: var(--gantt-primary) !important; }
+.gantt .bar { fill: rgba(255,255,255,0.14) !important; }
+.gantt .bar-label { fill: rgba(255,255,255,0.88) !important; font-size: 12px; }
+.gantt .grid-header { fill: rgba(255,255,255,0.06) !important; }
+.gantt .grid-row { fill: rgba(255,255,255,0.03) !important; }
+.gantt .grid-background { fill: transparent !important; }
+.gantt .tick { stroke: rgba(255,255,255,0.10) !important; }
+.gantt .today-highlight { fill: rgba(53,137,139,0.16) !important; }
+
+.gantt .popup-wrapper { background: #0e1015 !important; border: 1px solid rgba(255,255,255,0.10) !important; }
+.gantt .popup-wrapper .title { color: rgba(255,255,255,0.92) !important; }
+.gantt .popup-wrapper .subtitle { color: rgba(184,188,198,0.92) !important; }
